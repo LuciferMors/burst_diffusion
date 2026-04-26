@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.genesis/
+.mors_rag/
+data/*.bin
+data/tokenizer.json
+logs/
+*.pt
+*.ckpt
+.env
